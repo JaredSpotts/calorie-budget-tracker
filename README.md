@@ -10,4 +10,5 @@ The program uses the formula:
 
 At startup, it reads values from `save.json` and automatically resets daily values if the saved date does not match today’s date.
 
+
 The BMR estimate is calculated by dividing the BMR by 24 *(the base number of calories burned per hour)* and multiplying it by the number of hours remaining in the day *(using the DATE variable obtained at the start of the program)*
